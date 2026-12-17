@@ -2,7 +2,10 @@ import {
   Geist,
   Geist_Mono,
   Instrument_Sans,
+  Inter_Tight,
   Manrope,
+  Plus_Jakarta_Sans,
+  Space_Mono,
 } from "next/font/google"
 
 import "./globals.css"
@@ -26,6 +29,22 @@ const instrumentSans = Instrument_Sans({
   variable: "--font-instrument",
 })
 
+const spaceMono = Space_Mono({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-space-mono",
+})
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-plus-jakarta",
+})
+
+const interTight = Inter_Tight({
+  subsets: ["latin"],
+  variable: "--font-inter-tight",
+})
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -40,6 +59,9 @@ export default function RootLayout({
         fontMono.variable,
         manrope.variable,
         instrumentSans.variable,
+        spaceMono.variable,
+        plusJakartaSans.variable,
+        interTight.variable,
         "font-sans",
         geist.variable
       )}
